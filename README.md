@@ -31,7 +31,7 @@ See 01_cleaning.sql
 - Exported the clean dataset for Python analysis
 
 ## SQL Analysis
-[`sql/02_analysis.sql`](sql/02_analysis.sql) reproduces the key findings below in SQL: penalty rate and estimated cost (CTEs), state penalty ranking (`RANK()`), star rating vs readmissions, region-by-condition pivot (conditional aggregation), Hip/Knee volume buckets, NYC borough comparison, Massachusetts best and worst hospitals (`ROW_NUMBER()`), and the top 10 most-penalized hospitals.
+02_cleaning.sql reproduces the key findings below in SQL: penalty rate and estimated cost (CTEs), state penalty ranking (`RANK()`), star rating vs readmissions, region-by-condition pivot (conditional aggregation), Hip/Knee volume buckets, NYC borough comparison, Massachusetts best and worst hospitals (`ROW_NUMBER()`), and the top 10 most-penalized hospitals.
 
 ### Reproduce
 1. Download the FY2026 Hospital Readmissions Reduction Program and Hospital General Information CSVs from [data.cms.gov](https://data.cms.gov/provider-data/) into `data/raw/`
