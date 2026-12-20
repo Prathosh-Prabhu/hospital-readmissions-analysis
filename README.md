@@ -21,7 +21,7 @@ FY2026 penalties applied based on this performance window
 After cleaning and joining: 7,968 records across 2,428 hospitals in 51 states
 
 ## Data Cleaning (SQL)
-See [`sql/01_cleaning.sql`](sql/01_cleaning.sql).
+See 01_cleaning.sql
 - Profiled the raw data: 18,330 hospital-condition rows across 3,055 hospitals
 - Joined the Readmissions and General Information datasets on Facility ID
 - Removed records with suppressed excess ratios or discharge counts, and readmission counts CMS reports as "Too Few to Report"
